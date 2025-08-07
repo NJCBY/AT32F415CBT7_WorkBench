@@ -1,0 +1,18 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"wk_debug.h": "c",
+			"at32f415_wk_config.h": "c",
+			"at32f415.h": "c",
+			"app_main.h": "c",
+			"wk_system.h": "c"
+		},
+		"commentTranslate.hover.enabled": true,
+		"Codegeex.RepoIndex": true
+	}
+}

@@ -1,0 +1,57 @@
+{
+    envs_arch_arm_plat_cross = {
+        plat = "cross",
+        __global = true,
+        arch = "arm",
+        __checked = true
+    },
+    cross_arch_arm_plat_cross = {
+        plat = "cross",
+        __global = true,
+        arch = "arm",
+        __checked = false
+    },
+    tool_target_at32f415cbt7_cross_arm_as = {
+        toolname = "gcc",
+        toolchain_info = {
+            plat = "cross",
+            cachekey = "gcc-arm-none-eabi-10.3_arch_arm_plat_cross",
+            name = "gcc-arm-none-eabi-10.3",
+            arch = "arm"
+        },
+        program = [[E:\gcc-arm-none-eabi-10.3\bin\arm-none-eabi-gcc]]
+    },
+    tool_target_at32f415cbt7_cross_arm_cc = {
+        toolname = "gcc",
+        toolchain_info = {
+            plat = "cross",
+            cachekey = "gcc-arm-none-eabi-10.3_arch_arm_plat_cross",
+            name = "gcc-arm-none-eabi-10.3",
+            arch = "arm"
+        },
+        program = [[E:\gcc-arm-none-eabi-10.3\bin\arm-none-eabi-gcc]]
+    },
+    ["gcc-arm-none-eabi-10.3_arch_arm_plat_cross"] = {
+        plat = "cross",
+        cross = "arm-none-eabi-",
+        __checked = {
+            bindir = [[E:\gcc-arm-none-eabi-10.3\bin]],
+            sdkdir = "E:/gcc-arm-none-eabi-10.3",
+            cross = "arm-none-eabi-"
+        },
+        __global = true,
+        bindir = [[E:\gcc-arm-none-eabi-10.3\bin]],
+        arch = "arm",
+        sdkdir = "E:/gcc-arm-none-eabi-10.3"
+    },
+    tool_target_at32f415cbt7_cross_arm_ld = {
+        toolname = "gxx",
+        toolchain_info = {
+            plat = "cross",
+            cachekey = "gcc-arm-none-eabi-10.3_arch_arm_plat_cross",
+            name = "gcc-arm-none-eabi-10.3",
+            arch = "arm"
+        },
+        program = [[E:\gcc-arm-none-eabi-10.3\bin\arm-none-eabi-g++]]
+    }
+}

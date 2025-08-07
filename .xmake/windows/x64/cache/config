@@ -1,0 +1,12 @@
+{
+    options = {
+        plat = "cross",
+        clean = true,
+        arch = "arm",
+        mode = "release"
+    },
+    recheck = false,
+    mtimes = {
+        ["xmake.lua"] = 1754536048
+    }
+}

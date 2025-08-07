@@ -1,0 +1,30 @@
+[36m
+    ╔══════════════════════════════════════════════════╗
+    ║              POST-BUILD PROCESSING               ║
+    ╚══════════════════════════════════════════════════╝
+        [0m
+  🔄 Generating HEX file...
+[32m  ✅ HEX file generated successfully (10.14 KB)[0m
+  🔄 Generating BIN file...
+[32m  ✅ BIN file generated successfully (3.57 KB)[0m
+[36m
+    ────────────────────────────────────────────────
+    MEMORY USAGE REPORT
+    ────────────────────────────────────────────────[0m
+    MEMORY               USED        TOTAL        USAGE
+    ──────────────────────────────────────────────────
+    [32mFlash:             3660 B     131072 B       2.79%[0m
+    [32mRAM:               1584 B      32768 B       4.83%[0m
+    
+    Flash usage: [░░░░░░░░░░░░░░░░░░░░] 2.79%
+    RAM usage:   [░░░░░░░░░░░░░░░░░░░░] 4.83%
+    
+    Status: 
+      [32m• Flash: HEALTHY [0m(Plenty of space available)
+      [32m• RAM:   HEALTHY [0m(Plenty of space available)
+[32m
+    ╔══════════════════════════════════════════════════╗
+    ║        ✅ POST-BUILD COMPLETED SUCCESSFULLY       ║
+    ╚══════════════════════════════════════════════════╝
+        [0m
+[100%]: build ok, spent 0.781s

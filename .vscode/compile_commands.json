@@ -1,0 +1,156 @@
+[
+{
+  "directory": "e:\\MCUFile\\AT32F415\\AT32F415CBT7_WorkBench",
+  "arguments": ["E:\\gcc-arm-none-eabi-10.3\\bin\\arm-none-eabi-gcc.exe", "-c", "-fvisibility=hidden", "-O3", "-Icmsis\\core_support", "-Icmsis\\device_support", "-Idrivers\\inc", "-Iproject\\inc", "-Ibsp\\inc", "-Iapp\\inc", "-DAT32F415CBT7", "-DUSE_STDPERIPH_DRIVER", "-Og", "-mcpu=cortex-m4", "-mthumb", "-x", "assembler-with-cpp", "-Wall", "-fdata-sections", "-ffunction-sections", "-g", "-gdwarf-2", "-o", "build\\.objs\\at32f415cbt7\\cross\\arm\\release\\cmsis\\device_support\\startup\\gcc\\startup_at32f415.s.o", "cmsis\\device_support\\startup\\gcc\\startup_at32f415.s"],
+  "file": "cmsis\\device_support\\startup\\gcc\\startup_at32f415.s"
+},
+{
+  "directory": "e:\\MCUFile\\AT32F415\\AT32F415CBT7_WorkBench",
+  "arguments": ["E:\\gcc-arm-none-eabi-10.3\\bin\\arm-none-eabi-gcc.exe", "-c", "-fvisibility=hidden", "-O3", "-Icmsis\\core_support", "-Icmsis\\device_support", "-Idrivers\\inc", "-Iproject\\inc", "-Ibsp\\inc", "-Iapp\\inc", "-DAT32F415CBT7", "-DUSE_STDPERIPH_DRIVER", "-Os", "-mcpu=cortex-m4", "-mthumb", "-Wall", "-fdata-sections", "-ffunction-sections", "-mfloat-abi=soft", "-DNDEBUG", "-o", "build\\.objs\\at32f415cbt7\\cross\\arm\\release\\app\\src\\app_main.c.o", "app\\src\\app_main.c"],
+  "file": "app\\src\\app_main.c"
+},
+{
+  "directory": "e:\\MCUFile\\AT32F415\\AT32F415CBT7_WorkBench",
+  "arguments": ["E:\\gcc-arm-none-eabi-10.3\\bin\\arm-none-eabi-gcc.exe", "-c", "-fvisibility=hidden", "-O3", "-Icmsis\\core_support", "-Icmsis\\device_support", "-Idrivers\\inc", "-Iproject\\inc", "-Ibsp\\inc", "-Iapp\\inc", "-DAT32F415CBT7", "-DUSE_STDPERIPH_DRIVER", "-Os", "-mcpu=cortex-m4", "-mthumb", "-Wall", "-fdata-sections", "-ffunction-sections", "-mfloat-abi=soft", "-DNDEBUG", "-o", "build\\.objs\\at32f415cbt7\\cross\\arm\\release\\bsp\\src\\led.c.o", "bsp\\src\\led.c"],
+  "file": "bsp\\src\\led.c"
+},
+{
+  "directory": "e:\\MCUFile\\AT32F415\\AT32F415CBT7_WorkBench",
+  "arguments": ["E:\\gcc-arm-none-eabi-10.3\\bin\\arm-none-eabi-gcc.exe", "-c", "-fvisibility=hidden", "-O3", "-Icmsis\\core_support", "-Icmsis\\device_support", "-Idrivers\\inc", "-Iproject\\inc", "-Ibsp\\inc", "-Iapp\\inc", "-DAT32F415CBT7", "-DUSE_STDPERIPH_DRIVER", "-Os", "-mcpu=cortex-m4", "-mthumb", "-Wall", "-fdata-sections", "-ffunction-sections", "-mfloat-abi=soft", "-DNDEBUG", "-o", "build\\.objs\\at32f415cbt7\\cross\\arm\\release\\drivers\\src\\at32f415_adc.c.o", "drivers\\src\\at32f415_adc.c"],
+  "file": "drivers\\src\\at32f415_adc.c"
+},
+{
+  "directory": "e:\\MCUFile\\AT32F415\\AT32F415CBT7_WorkBench",
+  "arguments": ["E:\\gcc-arm-none-eabi-10.3\\bin\\arm-none-eabi-gcc.exe", "-c", "-fvisibility=hidden", "-O3", "-Icmsis\\core_support", "-Icmsis\\device_support", "-Idrivers\\inc", "-Iproject\\inc", "-Ibsp\\inc", "-Iapp\\inc", "-DAT32F415CBT7", "-DUSE_STDPERIPH_DRIVER", "-Os", "-mcpu=cortex-m4", "-mthumb", "-Wall", "-fdata-sections", "-ffunction-sections", "-mfloat-abi=soft", "-DNDEBUG", "-o", "build\\.objs\\at32f415cbt7\\cross\\arm\\release\\drivers\\src\\at32f415_can.c.o", "drivers\\src\\at32f415_can.c"],
+  "file": "drivers\\src\\at32f415_can.c"
+},
+{
+  "directory": "e:\\MCUFile\\AT32F415\\AT32F415CBT7_WorkBench",
+  "arguments": ["E:\\gcc-arm-none-eabi-10.3\\bin\\arm-none-eabi-gcc.exe", "-c", "-fvisibility=hidden", "-O3", "-Icmsis\\core_support", "-Icmsis\\device_support", "-Idrivers\\inc", "-Iproject\\inc", "-Ibsp\\inc", "-Iapp\\inc", "-DAT32F415CBT7", "-DUSE_STDPERIPH_DRIVER", "-Os", "-mcpu=cortex-m4", "-mthumb", "-Wall", "-fdata-sections", "-ffunction-sections", "-mfloat-abi=soft", "-DNDEBUG", "-o", "build\\.objs\\at32f415cbt7\\cross\\arm\\release\\drivers\\src\\at32f415_cmp.c.o", "drivers\\src\\at32f415_cmp.c"],
+  "file": "drivers\\src\\at32f415_cmp.c"
+},
+{
+  "directory": "e:\\MCUFile\\AT32F415\\AT32F415CBT7_WorkBench",
+  "arguments": ["E:\\gcc-arm-none-eabi-10.3\\bin\\arm-none-eabi-gcc.exe", "-c", "-fvisibility=hidden", "-O3", "-Icmsis\\core_support", "-Icmsis\\device_support", "-Idrivers\\inc", "-Iproject\\inc", "-Ibsp\\inc", "-Iapp\\inc", "-DAT32F415CBT7", "-DUSE_STDPERIPH_DRIVER", "-Os", "-mcpu=cortex-m4", "-mthumb", "-Wall", "-fdata-sections", "-ffunction-sections", "-mfloat-abi=soft", "-DNDEBUG", "-o", "build\\.objs\\at32f415cbt7\\cross\\arm\\release\\drivers\\src\\at32f415_crc.c.o", "drivers\\src\\at32f415_crc.c"],
+  "file": "drivers\\src\\at32f415_crc.c"
+},
+{
+  "directory": "e:\\MCUFile\\AT32F415\\AT32F415CBT7_WorkBench",
+  "arguments": ["E:\\gcc-arm-none-eabi-10.3\\bin\\arm-none-eabi-gcc.exe", "-c", "-fvisibility=hidden", "-O3", "-Icmsis\\core_support", "-Icmsis\\device_support", "-Idrivers\\inc", "-Iproject\\inc", "-Ibsp\\inc", "-Iapp\\inc", "-DAT32F415CBT7", "-DUSE_STDPERIPH_DRIVER", "-Os", "-mcpu=cortex-m4", "-mthumb", "-Wall", "-fdata-sections", "-ffunction-sections", "-mfloat-abi=soft", "-DNDEBUG", "-o", "build\\.objs\\at32f415cbt7\\cross\\arm\\release\\drivers\\src\\at32f415_crm.c.o", "drivers\\src\\at32f415_crm.c"],
+  "file": "drivers\\src\\at32f415_crm.c"
+},
+{
+  "directory": "e:\\MCUFile\\AT32F415\\AT32F415CBT7_WorkBench",
+  "arguments": ["E:\\gcc-arm-none-eabi-10.3\\bin\\arm-none-eabi-gcc.exe", "-c", "-fvisibility=hidden", "-O3", "-Icmsis\\core_support", "-Icmsis\\device_support", "-Idrivers\\inc", "-Iproject\\inc", "-Ibsp\\inc", "-Iapp\\inc", "-DAT32F415CBT7", "-DUSE_STDPERIPH_DRIVER", "-Os", "-mcpu=cortex-m4", "-mthumb", "-Wall", "-fdata-sections", "-ffunction-sections", "-mfloat-abi=soft", "-DNDEBUG", "-o", "build\\.objs\\at32f415cbt7\\cross\\arm\\release\\drivers\\src\\at32f415_debug.c.o", "drivers\\src\\at32f415_debug.c"],
+  "file": "drivers\\src\\at32f415_debug.c"
+},
+{
+  "directory": "e:\\MCUFile\\AT32F415\\AT32F415CBT7_WorkBench",
+  "arguments": ["E:\\gcc-arm-none-eabi-10.3\\bin\\arm-none-eabi-gcc.exe", "-c", "-fvisibility=hidden", "-O3", "-Icmsis\\core_support", "-Icmsis\\device_support", "-Idrivers\\inc", "-Iproject\\inc", "-Ibsp\\inc", "-Iapp\\inc", "-DAT32F415CBT7", "-DUSE_STDPERIPH_DRIVER", "-Os", "-mcpu=cortex-m4", "-mthumb", "-Wall", "-fdata-sections", "-ffunction-sections", "-mfloat-abi=soft", "-DNDEBUG", "-o", "build\\.objs\\at32f415cbt7\\cross\\arm\\release\\drivers\\src\\at32f415_dma.c.o", "drivers\\src\\at32f415_dma.c"],
+  "file": "drivers\\src\\at32f415_dma.c"
+},
+{
+  "directory": "e:\\MCUFile\\AT32F415\\AT32F415CBT7_WorkBench",
+  "arguments": ["E:\\gcc-arm-none-eabi-10.3\\bin\\arm-none-eabi-gcc.exe", "-c", "-fvisibility=hidden", "-O3", "-Icmsis\\core_support", "-Icmsis\\device_support", "-Idrivers\\inc", "-Iproject\\inc", "-Ibsp\\inc", "-Iapp\\inc", "-DAT32F415CBT7", "-DUSE_STDPERIPH_DRIVER", "-Os", "-mcpu=cortex-m4", "-mthumb", "-Wall", "-fdata-sections", "-ffunction-sections", "-mfloat-abi=soft", "-DNDEBUG", "-o", "build\\.objs\\at32f415cbt7\\cross\\arm\\release\\drivers\\src\\at32f415_ertc.c.o", "drivers\\src\\at32f415_ertc.c"],
+  "file": "drivers\\src\\at32f415_ertc.c"
+},
+{
+  "directory": "e:\\MCUFile\\AT32F415\\AT32F415CBT7_WorkBench",
+  "arguments": ["E:\\gcc-arm-none-eabi-10.3\\bin\\arm-none-eabi-gcc.exe", "-c", "-fvisibility=hidden", "-O3", "-Icmsis\\core_support", "-Icmsis\\device_support", "-Idrivers\\inc", "-Iproject\\inc", "-Ibsp\\inc", "-Iapp\\inc", "-DAT32F415CBT7", "-DUSE_STDPERIPH_DRIVER", "-Os", "-mcpu=cortex-m4", "-mthumb", "-Wall", "-fdata-sections", "-ffunction-sections", "-mfloat-abi=soft", "-DNDEBUG", "-o", "build\\.objs\\at32f415cbt7\\cross\\arm\\release\\drivers\\src\\at32f415_exint.c.o", "drivers\\src\\at32f415_exint.c"],
+  "file": "drivers\\src\\at32f415_exint.c"
+},
+{
+  "directory": "e:\\MCUFile\\AT32F415\\AT32F415CBT7_WorkBench",
+  "arguments": ["E:\\gcc-arm-none-eabi-10.3\\bin\\arm-none-eabi-gcc.exe", "-c", "-fvisibility=hidden", "-O3", "-Icmsis\\core_support", "-Icmsis\\device_support", "-Idrivers\\inc", "-Iproject\\inc", "-Ibsp\\inc", "-Iapp\\inc", "-DAT32F415CBT7", "-DUSE_STDPERIPH_DRIVER", "-Os", "-mcpu=cortex-m4", "-mthumb", "-Wall", "-fdata-sections", "-ffunction-sections", "-mfloat-abi=soft", "-DNDEBUG", "-o", "build\\.objs\\at32f415cbt7\\cross\\arm\\release\\drivers\\src\\at32f415_flash.c.o", "drivers\\src\\at32f415_flash.c"],
+  "file": "drivers\\src\\at32f415_flash.c"
+},
+{
+  "directory": "e:\\MCUFile\\AT32F415\\AT32F415CBT7_WorkBench",
+  "arguments": ["E:\\gcc-arm-none-eabi-10.3\\bin\\arm-none-eabi-gcc.exe", "-c", "-fvisibility=hidden", "-O3", "-Icmsis\\core_support", "-Icmsis\\device_support", "-Idrivers\\inc", "-Iproject\\inc", "-Ibsp\\inc", "-Iapp\\inc", "-DAT32F415CBT7", "-DUSE_STDPERIPH_DRIVER", "-Os", "-mcpu=cortex-m4", "-mthumb", "-Wall", "-fdata-sections", "-ffunction-sections", "-mfloat-abi=soft", "-DNDEBUG", "-o", "build\\.objs\\at32f415cbt7\\cross\\arm\\release\\drivers\\src\\at32f415_gpio.c.o", "drivers\\src\\at32f415_gpio.c"],
+  "file": "drivers\\src\\at32f415_gpio.c"
+},
+{
+  "directory": "e:\\MCUFile\\AT32F415\\AT32F415CBT7_WorkBench",
+  "arguments": ["E:\\gcc-arm-none-eabi-10.3\\bin\\arm-none-eabi-gcc.exe", "-c", "-fvisibility=hidden", "-O3", "-Icmsis\\core_support", "-Icmsis\\device_support", "-Idrivers\\inc", "-Iproject\\inc", "-Ibsp\\inc", "-Iapp\\inc", "-DAT32F415CBT7", "-DUSE_STDPERIPH_DRIVER", "-Os", "-mcpu=cortex-m4", "-mthumb", "-Wall", "-fdata-sections", "-ffunction-sections", "-mfloat-abi=soft", "-DNDEBUG", "-o", "build\\.objs\\at32f415cbt7\\cross\\arm\\release\\drivers\\src\\at32f415_i2c.c.o", "drivers\\src\\at32f415_i2c.c"],
+  "file": "drivers\\src\\at32f415_i2c.c"
+},
+{
+  "directory": "e:\\MCUFile\\AT32F415\\AT32F415CBT7_WorkBench",
+  "arguments": ["E:\\gcc-arm-none-eabi-10.3\\bin\\arm-none-eabi-gcc.exe", "-c", "-fvisibility=hidden", "-O3", "-Icmsis\\core_support", "-Icmsis\\device_support", "-Idrivers\\inc", "-Iproject\\inc", "-Ibsp\\inc", "-Iapp\\inc", "-DAT32F415CBT7", "-DUSE_STDPERIPH_DRIVER", "-Os", "-mcpu=cortex-m4", "-mthumb", "-Wall", "-fdata-sections", "-ffunction-sections", "-mfloat-abi=soft", "-DNDEBUG", "-o", "build\\.objs\\at32f415cbt7\\cross\\arm\\release\\drivers\\src\\at32f415_misc.c.o", "drivers\\src\\at32f415_misc.c"],
+  "file": "drivers\\src\\at32f415_misc.c"
+},
+{
+  "directory": "e:\\MCUFile\\AT32F415\\AT32F415CBT7_WorkBench",
+  "arguments": ["E:\\gcc-arm-none-eabi-10.3\\bin\\arm-none-eabi-gcc.exe", "-c", "-fvisibility=hidden", "-O3", "-Icmsis\\core_support", "-Icmsis\\device_support", "-Idrivers\\inc", "-Iproject\\inc", "-Ibsp\\inc", "-Iapp\\inc", "-DAT32F415CBT7", "-DUSE_STDPERIPH_DRIVER", "-Os", "-mcpu=cortex-m4", "-mthumb", "-Wall", "-fdata-sections", "-ffunction-sections", "-mfloat-abi=soft", "-DNDEBUG", "-o", "build\\.objs\\at32f415cbt7\\cross\\arm\\release\\drivers\\src\\at32f415_pwc.c.o", "drivers\\src\\at32f415_pwc.c"],
+  "file": "drivers\\src\\at32f415_pwc.c"
+},
+{
+  "directory": "e:\\MCUFile\\AT32F415\\AT32F415CBT7_WorkBench",
+  "arguments": ["E:\\gcc-arm-none-eabi-10.3\\bin\\arm-none-eabi-gcc.exe", "-c", "-fvisibility=hidden", "-O3", "-Icmsis\\core_support", "-Icmsis\\device_support", "-Idrivers\\inc", "-Iproject\\inc", "-Ibsp\\inc", "-Iapp\\inc", "-DAT32F415CBT7", "-DUSE_STDPERIPH_DRIVER", "-Os", "-mcpu=cortex-m4", "-mthumb", "-Wall", "-fdata-sections", "-ffunction-sections", "-mfloat-abi=soft", "-DNDEBUG", "-o", "build\\.objs\\at32f415cbt7\\cross\\arm\\release\\drivers\\src\\at32f415_sdio.c.o", "drivers\\src\\at32f415_sdio.c"],
+  "file": "drivers\\src\\at32f415_sdio.c"
+},
+{
+  "directory": "e:\\MCUFile\\AT32F415\\AT32F415CBT7_WorkBench",
+  "arguments": ["E:\\gcc-arm-none-eabi-10.3\\bin\\arm-none-eabi-gcc.exe", "-c", "-fvisibility=hidden", "-O3", "-Icmsis\\core_support", "-Icmsis\\device_support", "-Idrivers\\inc", "-Iproject\\inc", "-Ibsp\\inc", "-Iapp\\inc", "-DAT32F415CBT7", "-DUSE_STDPERIPH_DRIVER", "-Os", "-mcpu=cortex-m4", "-mthumb", "-Wall", "-fdata-sections", "-ffunction-sections", "-mfloat-abi=soft", "-DNDEBUG", "-o", "build\\.objs\\at32f415cbt7\\cross\\arm\\release\\drivers\\src\\at32f415_spi.c.o", "drivers\\src\\at32f415_spi.c"],
+  "file": "drivers\\src\\at32f415_spi.c"
+},
+{
+  "directory": "e:\\MCUFile\\AT32F415\\AT32F415CBT7_WorkBench",
+  "arguments": ["E:\\gcc-arm-none-eabi-10.3\\bin\\arm-none-eabi-gcc.exe", "-c", "-fvisibility=hidden", "-O3", "-Icmsis\\core_support", "-Icmsis\\device_support", "-Idrivers\\inc", "-Iproject\\inc", "-Ibsp\\inc", "-Iapp\\inc", "-DAT32F415CBT7", "-DUSE_STDPERIPH_DRIVER", "-Os", "-mcpu=cortex-m4", "-mthumb", "-Wall", "-fdata-sections", "-ffunction-sections", "-mfloat-abi=soft", "-DNDEBUG", "-o", "build\\.objs\\at32f415cbt7\\cross\\arm\\release\\drivers\\src\\at32f415_tmr.c.o", "drivers\\src\\at32f415_tmr.c"],
+  "file": "drivers\\src\\at32f415_tmr.c"
+},
+{
+  "directory": "e:\\MCUFile\\AT32F415\\AT32F415CBT7_WorkBench",
+  "arguments": ["E:\\gcc-arm-none-eabi-10.3\\bin\\arm-none-eabi-gcc.exe", "-c", "-fvisibility=hidden", "-O3", "-Icmsis\\core_support", "-Icmsis\\device_support", "-Idrivers\\inc", "-Iproject\\inc", "-Ibsp\\inc", "-Iapp\\inc", "-DAT32F415CBT7", "-DUSE_STDPERIPH_DRIVER", "-Os", "-mcpu=cortex-m4", "-mthumb", "-Wall", "-fdata-sections", "-ffunction-sections", "-mfloat-abi=soft", "-DNDEBUG", "-o", "build\\.objs\\at32f415cbt7\\cross\\arm\\release\\drivers\\src\\at32f415_usart.c.o", "drivers\\src\\at32f415_usart.c"],
+  "file": "drivers\\src\\at32f415_usart.c"
+},
+{
+  "directory": "e:\\MCUFile\\AT32F415\\AT32F415CBT7_WorkBench",
+  "arguments": ["E:\\gcc-arm-none-eabi-10.3\\bin\\arm-none-eabi-gcc.exe", "-c", "-fvisibility=hidden", "-O3", "-Icmsis\\core_support", "-Icmsis\\device_support", "-Idrivers\\inc", "-Iproject\\inc", "-Ibsp\\inc", "-Iapp\\inc", "-DAT32F415CBT7", "-DUSE_STDPERIPH_DRIVER", "-Os", "-mcpu=cortex-m4", "-mthumb", "-Wall", "-fdata-sections", "-ffunction-sections", "-mfloat-abi=soft", "-DNDEBUG", "-o", "build\\.objs\\at32f415cbt7\\cross\\arm\\release\\drivers\\src\\at32f415_usb.c.o", "drivers\\src\\at32f415_usb.c"],
+  "file": "drivers\\src\\at32f415_usb.c"
+},
+{
+  "directory": "e:\\MCUFile\\AT32F415\\AT32F415CBT7_WorkBench",
+  "arguments": ["E:\\gcc-arm-none-eabi-10.3\\bin\\arm-none-eabi-gcc.exe", "-c", "-fvisibility=hidden", "-O3", "-Icmsis\\core_support", "-Icmsis\\device_support", "-Idrivers\\inc", "-Iproject\\inc", "-Ibsp\\inc", "-Iapp\\inc", "-DAT32F415CBT7", "-DUSE_STDPERIPH_DRIVER", "-Os", "-mcpu=cortex-m4", "-mthumb", "-Wall", "-fdata-sections", "-ffunction-sections", "-mfloat-abi=soft", "-DNDEBUG", "-o", "build\\.objs\\at32f415cbt7\\cross\\arm\\release\\drivers\\src\\at32f415_wdt.c.o", "drivers\\src\\at32f415_wdt.c"],
+  "file": "drivers\\src\\at32f415_wdt.c"
+},
+{
+  "directory": "e:\\MCUFile\\AT32F415\\AT32F415CBT7_WorkBench",
+  "arguments": ["E:\\gcc-arm-none-eabi-10.3\\bin\\arm-none-eabi-gcc.exe", "-c", "-fvisibility=hidden", "-O3", "-Icmsis\\core_support", "-Icmsis\\device_support", "-Idrivers\\inc", "-Iproject\\inc", "-Ibsp\\inc", "-Iapp\\inc", "-DAT32F415CBT7", "-DUSE_STDPERIPH_DRIVER", "-Os", "-mcpu=cortex-m4", "-mthumb", "-Wall", "-fdata-sections", "-ffunction-sections", "-mfloat-abi=soft", "-DNDEBUG", "-o", "build\\.objs\\at32f415cbt7\\cross\\arm\\release\\drivers\\src\\at32f415_wwdt.c.o", "drivers\\src\\at32f415_wwdt.c"],
+  "file": "drivers\\src\\at32f415_wwdt.c"
+},
+{
+  "directory": "e:\\MCUFile\\AT32F415\\AT32F415CBT7_WorkBench",
+  "arguments": ["E:\\gcc-arm-none-eabi-10.3\\bin\\arm-none-eabi-gcc.exe", "-c", "-fvisibility=hidden", "-O3", "-Icmsis\\core_support", "-Icmsis\\device_support", "-Idrivers\\inc", "-Iproject\\inc", "-Ibsp\\inc", "-Iapp\\inc", "-DAT32F415CBT7", "-DUSE_STDPERIPH_DRIVER", "-Os", "-mcpu=cortex-m4", "-mthumb", "-Wall", "-fdata-sections", "-ffunction-sections", "-mfloat-abi=soft", "-DNDEBUG", "-o", "build\\.objs\\at32f415cbt7\\cross\\arm\\release\\project\\src\\at32f415_int.c.o", "project\\src\\at32f415_int.c"],
+  "file": "project\\src\\at32f415_int.c"
+},
+{
+  "directory": "e:\\MCUFile\\AT32F415\\AT32F415CBT7_WorkBench",
+  "arguments": ["E:\\gcc-arm-none-eabi-10.3\\bin\\arm-none-eabi-gcc.exe", "-c", "-fvisibility=hidden", "-O3", "-Icmsis\\core_support", "-Icmsis\\device_support", "-Idrivers\\inc", "-Iproject\\inc", "-Ibsp\\inc", "-Iapp\\inc", "-DAT32F415CBT7", "-DUSE_STDPERIPH_DRIVER", "-Os", "-mcpu=cortex-m4", "-mthumb", "-Wall", "-fdata-sections", "-ffunction-sections", "-mfloat-abi=soft", "-DNDEBUG", "-o", "build\\.objs\\at32f415cbt7\\cross\\arm\\release\\project\\src\\at32f415_wk_config.c.o", "project\\src\\at32f415_wk_config.c"],
+  "file": "project\\src\\at32f415_wk_config.c"
+},
+{
+  "directory": "e:\\MCUFile\\AT32F415\\AT32F415CBT7_WorkBench",
+  "arguments": ["E:\\gcc-arm-none-eabi-10.3\\bin\\arm-none-eabi-gcc.exe", "-c", "-fvisibility=hidden", "-O3", "-Icmsis\\core_support", "-Icmsis\\device_support", "-Idrivers\\inc", "-Iproject\\inc", "-Ibsp\\inc", "-Iapp\\inc", "-DAT32F415CBT7", "-DUSE_STDPERIPH_DRIVER", "-Os", "-mcpu=cortex-m4", "-mthumb", "-Wall", "-fdata-sections", "-ffunction-sections", "-mfloat-abi=soft", "-DNDEBUG", "-o", "build\\.objs\\at32f415cbt7\\cross\\arm\\release\\project\\src\\main.c.o", "project\\src\\main.c"],
+  "file": "project\\src\\main.c"
+},
+{
+  "directory": "e:\\MCUFile\\AT32F415\\AT32F415CBT7_WorkBench",
+  "arguments": ["E:\\gcc-arm-none-eabi-10.3\\bin\\arm-none-eabi-gcc.exe", "-c", "-fvisibility=hidden", "-O3", "-Icmsis\\core_support", "-Icmsis\\device_support", "-Idrivers\\inc", "-Iproject\\inc", "-Ibsp\\inc", "-Iapp\\inc", "-DAT32F415CBT7", "-DUSE_STDPERIPH_DRIVER", "-Os", "-mcpu=cortex-m4", "-mthumb", "-Wall", "-fdata-sections", "-ffunction-sections", "-mfloat-abi=soft", "-DNDEBUG", "-o", "build\\.objs\\at32f415cbt7\\cross\\arm\\release\\project\\src\\wk_debug.c.o", "project\\src\\wk_debug.c"],
+  "file": "project\\src\\wk_debug.c"
+},
+{
+  "directory": "e:\\MCUFile\\AT32F415\\AT32F415CBT7_WorkBench",
+  "arguments": ["E:\\gcc-arm-none-eabi-10.3\\bin\\arm-none-eabi-gcc.exe", "-c", "-fvisibility=hidden", "-O3", "-Icmsis\\core_support", "-Icmsis\\device_support", "-Idrivers\\inc", "-Iproject\\inc", "-Ibsp\\inc", "-Iapp\\inc", "-DAT32F415CBT7", "-DUSE_STDPERIPH_DRIVER", "-Os", "-mcpu=cortex-m4", "-mthumb", "-Wall", "-fdata-sections", "-ffunction-sections", "-mfloat-abi=soft", "-DNDEBUG", "-o", "build\\.objs\\at32f415cbt7\\cross\\arm\\release\\project\\src\\wk_gpio.c.o", "project\\src\\wk_gpio.c"],
+  "file": "project\\src\\wk_gpio.c"
+},
+{
+  "directory": "e:\\MCUFile\\AT32F415\\AT32F415CBT7_WorkBench",
+  "arguments": ["E:\\gcc-arm-none-eabi-10.3\\bin\\arm-none-eabi-gcc.exe", "-c", "-fvisibility=hidden", "-O3", "-Icmsis\\core_support", "-Icmsis\\device_support", "-Idrivers\\inc", "-Iproject\\inc", "-Ibsp\\inc", "-Iapp\\inc", "-DAT32F415CBT7", "-DUSE_STDPERIPH_DRIVER", "-Os", "-mcpu=cortex-m4", "-mthumb", "-Wall", "-fdata-sections", "-ffunction-sections", "-mfloat-abi=soft", "-DNDEBUG", "-o", "build\\.objs\\at32f415cbt7\\cross\\arm\\release\\project\\src\\wk_system.c.o", "project\\src\\wk_system.c"],
+  "file": "project\\src\\wk_system.c"
+},
+{
+  "directory": "e:\\MCUFile\\AT32F415\\AT32F415CBT7_WorkBench",
+  "arguments": ["E:\\gcc-arm-none-eabi-10.3\\bin\\arm-none-eabi-gcc.exe", "-c", "-fvisibility=hidden", "-O3", "-Icmsis\\core_support", "-Icmsis\\device_support", "-Idrivers\\inc", "-Iproject\\inc", "-Ibsp\\inc", "-Iapp\\inc", "-DAT32F415CBT7", "-DUSE_STDPERIPH_DRIVER", "-Os", "-mcpu=cortex-m4", "-mthumb", "-Wall", "-fdata-sections", "-ffunction-sections", "-mfloat-abi=soft", "-DNDEBUG", "-o", "build\\.objs\\at32f415cbt7\\cross\\arm\\release\\cmsis\\device_support\\system_at32f415.c.o", "cmsis\\device_support\\system_at32f415.c"],
+  "file": "cmsis\\device_support\\system_at32f415.c"
+}]

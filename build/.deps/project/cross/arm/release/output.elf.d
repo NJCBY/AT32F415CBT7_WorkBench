@@ -1,0 +1,52 @@
+{
+    files = {
+        [[build\.objs\project\cross\arm\release\cmsis\device_support\startup\gcc\startup_at32f415.s.o]],
+        [[build\.objs\project\cross\arm\release\app\src\app_main.c.o]],
+        [[build\.objs\project\cross\arm\release\bsp\src\led.c.o]],
+        [[build\.objs\project\cross\arm\release\drivers\src\at32f415_adc.c.o]],
+        [[build\.objs\project\cross\arm\release\drivers\src\at32f415_can.c.o]],
+        [[build\.objs\project\cross\arm\release\drivers\src\at32f415_cmp.c.o]],
+        [[build\.objs\project\cross\arm\release\drivers\src\at32f415_crc.c.o]],
+        [[build\.objs\project\cross\arm\release\drivers\src\at32f415_crm.c.o]],
+        [[build\.objs\project\cross\arm\release\drivers\src\at32f415_debug.c.o]],
+        [[build\.objs\project\cross\arm\release\drivers\src\at32f415_dma.c.o]],
+        [[build\.objs\project\cross\arm\release\drivers\src\at32f415_ertc.c.o]],
+        [[build\.objs\project\cross\arm\release\drivers\src\at32f415_exint.c.o]],
+        [[build\.objs\project\cross\arm\release\drivers\src\at32f415_flash.c.o]],
+        [[build\.objs\project\cross\arm\release\drivers\src\at32f415_gpio.c.o]],
+        [[build\.objs\project\cross\arm\release\drivers\src\at32f415_i2c.c.o]],
+        [[build\.objs\project\cross\arm\release\drivers\src\at32f415_misc.c.o]],
+        [[build\.objs\project\cross\arm\release\drivers\src\at32f415_pwc.c.o]],
+        [[build\.objs\project\cross\arm\release\drivers\src\at32f415_sdio.c.o]],
+        [[build\.objs\project\cross\arm\release\drivers\src\at32f415_spi.c.o]],
+        [[build\.objs\project\cross\arm\release\drivers\src\at32f415_tmr.c.o]],
+        [[build\.objs\project\cross\arm\release\drivers\src\at32f415_usart.c.o]],
+        [[build\.objs\project\cross\arm\release\drivers\src\at32f415_usb.c.o]],
+        [[build\.objs\project\cross\arm\release\drivers\src\at32f415_wdt.c.o]],
+        [[build\.objs\project\cross\arm\release\drivers\src\at32f415_wwdt.c.o]],
+        [[build\.objs\project\cross\arm\release\project\src\at32f415_int.c.o]],
+        [[build\.objs\project\cross\arm\release\project\src\at32f415_wk_config.c.o]],
+        [[build\.objs\project\cross\arm\release\project\src\main.c.o]],
+        [[build\.objs\project\cross\arm\release\project\src\wk_debug.c.o]],
+        [[build\.objs\project\cross\arm\release\project\src\wk_gpio.c.o]],
+        [[build\.objs\project\cross\arm\release\project\src\wk_system.c.o]],
+        [[build\.objs\project\cross\arm\release\cmsis\device_support\system_at32f415.c.o]]
+    },
+    values = {
+        [[E:\gcc-arm-none-eabi-10.3\bin\arm-none-eabi-g++]],
+        {
+            "-s",
+            "-mcpu=cortex-m4",
+            "-L./",
+            "-T",
+            "cmsis/device_support/startup/gcc/linker/AT32F415xB_FLASH.ld",
+            "-Wl,--gc-sections",
+            "-Wl,--print-memory-usage",
+            "--specs=nosys.specs",
+            "--specs=nano.specs",
+            "-lc",
+            "-lm",
+            "-lnosys"
+        }
+    }
+}
